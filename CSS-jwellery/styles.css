@@ -1,0 +1,247 @@
+/* --------------------
+   Global Styles
+-------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #fff;
+  color: #222;
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+  border-radius: 6px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* --------------------
+   Header & Nav
+-------------------- */
+header {
+  position: sticky;
+  top: 0;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  z-index: 100;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 5%;
+}
+
+.logo {
+  font-family: "Playfair Display", serif;
+  font-size: 1.6rem;
+  letter-spacing: 2px;
+}
+
+nav ul {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+nav a:hover {
+  color: #c7a14a;
+}
+
+/* --------------------
+   Hero Section
+-------------------- */
+.hero {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: linear-gradient(to right, #000000aa, #000000aa),
+              url("../images/hero.jpg") center/cover;
+  color: #fff;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-family: "Playfair Display", serif;
+}
+
+.hero p {
+  margin: 1rem 0 2rem;
+  font-size: 1.1rem;
+}
+
+/* --------------------
+   Sections
+-------------------- */
+section {
+  padding: 4rem 5%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 2.5rem;
+  font-family: "Playfair Display", serif;
+  font-size: 2rem;
+}
+
+/* --------------------
+   Featured Grid
+-------------------- */
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.featured-grid article {
+  text-align: center;
+  transition: 0.3s;
+}
+
+.featured-grid article:hover {
+  transform: translateY(-5px);
+}
+
+/* --------------------
+   Product Cards
+-------------------- */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+}
+
+.product-card {
+  border: 1px solid #eee;
+  padding: 1rem;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* --------------------
+   Features
+-------------------- */
+.features {
+  display: flex;
+  gap: 2rem;
+  text-align: center;
+}
+
+.features article {
+  flex: 1;
+}
+
+/* --------------------
+   Newsletter
+-------------------- */
+.newsletter {
+  background: #111;
+  color: #fff;
+  text-align: center;
+}
+
+.newsletter form {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.newsletter input {
+  padding: 0.6rem;
+  width: 250px;
+}
+
+/* --------------------
+   Footer
+-------------------- */
+footer {
+  background: #000;
+  color: #aaa;
+  padding: 2rem 5%;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 2rem;
+}
+
+footer ul {
+  list-style: none;
+}
+
+footer a:hover {
+  color: #c7a14a;
+}
+
+/* --------------------
+   Responsive
+-------------------- */
+@media (max-width: 768px) {
+  .features {
+    flex-direction: column;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+}
+
+/* -------- FIX IMAGE SIZE ISSUE -------- */
+.featured-grid figure {
+  width: 100%;
+  height: 350px;        /* SAME HEIGHT FOR ALL */
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.featured-grid figure img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;   /* 🔥 MOST IMPORTANT */
+}
+
+.btn-wrapper {
+  display: flex;
+  justify-content: center;   /* center button */
+  margin-top: 1rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.8rem 2.5rem;
+  border: 1px solid #c7a14a;
+  background: #c7a14a;
+  color: #000;
+  font-weight: 500;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: transparent;
+  color: #c7a14a;
+}
+
